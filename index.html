@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MuhSher — Ароматы, косметика и подарочное комбо</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <img class="logo" src="images/logomuhsher.jpeg" alt="Логотип MuhSher">
+      <div>
+        <h1 class="brand-name">MuhSher</h1>
+        <p class="brand-sub">Ароматы, косметика и подарочное комбо</p>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <nav class="filters" aria-label="Разделы каталога">
+        <button class="filter-btn active" type="button" data-filter="all">Все разделы</button>
+        <button class="filter-btn" type="button" data-filter="fragrances">Ароматы</button>
+        <button class="filter-btn" type="button" data-filter="care">Дезодоранты и косметика</button>
+        <button class="filter-btn" type="button" data-filter="combos">Подарочное комбо</button>
+      </nav>
+
+      <div class="gender-filters" aria-label="Фильтр по полу">
+        <button class="gender-btn active" type="button" data-gender="all">Все</button>
+        <button class="gender-btn" type="button" data-gender="male">Мужское</button>
+        <button class="gender-btn" type="button" data-gender="female">Женское</button>
+      </div>
+    </div>
+
+    <div class="seasonal-bar" id="seasonalBar" aria-label="Сезонные подборки">
+      <span class="seasonal-label">Подборка к празднику:</span>
+      <button class="occasion-btn active" type="button" data-occasion="all">Все</button>
+      <button class="occasion-btn" type="button" data-occasion="feb23" data-season-key="feb23">23 февраля</button>
+      <button class="occasion-btn" type="button" data-occasion="mar8" data-season-key="mar8">8 Марта</button>
+      <button class="occasion-btn" type="button" data-occasion="birthday" data-season-key="birthday">День рождения</button>
+    </div>
+
+    <main>
+      <section class="section" data-category="fragrances">
+        <h2 class="section-title">Ароматы</h2>
+        <div class="grid">
+          <article
+            class="card"
+            data-code="MS-01"
+            data-title="Amiral, 100 мл"
+            data-price="75 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/amiral.png" data-caption="Amiral, 100 мл — MS-01">
+              <img src="images/amiral.png" alt="Amiral, 100 мл — код MS-01">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-01</div>
+            <div class="title">Amiral, 100 мл</div>
+            <div class="price">75 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-code="MS-02"
+            data-title="Des Tentations Star, 100 мл"
+            data-price="110 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/des_tentations_star.png" data-caption="Des Tentations Star, 100 мл — MS-02">
+              <img src="images/des_tentations_star.png" alt="Des Tentations Star, 100 мл — код MS-02">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-02</div>
+            <div class="title">Des Tentations Star, 100 мл</div>
+            <div class="price">110 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-code="MS-03"
+            data-title="Zebra, 75 мл"
+            data-price="75 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/zebra.png" data-caption="Zebra, 75 мл — MS-03">
+              <img src="images/zebra.png" alt="Zebra, 75 мл — код MS-03">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-03</div>
+            <div class="title">Zebra, 75 мл</div>
+            <div class="price">75 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-code="MS-04"
+            data-title="Imaginari Jacques Yves, 100 мл"
+            data-price="75 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/imaginari_jacques_yves.png" data-caption="Imaginari Jacques Yves, 100 мл — MS-04">
+              <img src="images/imaginari_jacques_yves.png" alt="Imaginari Jacques Yves, 100 мл — код MS-04">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-04</div>
+            <div class="title">Imaginari Jacques Yves, 100 мл</div>
+            <div class="price">75 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-code="MS-05"
+            data-title="Imperium, 100 мл"
+            data-price="110 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/imperium.png" data-caption="Imperium, 100 мл — MS-05">
+              <img src="images/imperium.png" alt="Imperium, 100 мл — код MS-05">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-05</div>
+            <div class="title">Imperium, 100 мл</div>
+            <div class="price">110 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-code="MS-06"
+            data-title="Grandeur, 80 мл"
+            data-price="75 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/grandeur.png" data-caption="Grandeur, 80 мл — MS-06">
+              <img src="images/grandeur.png" alt="Grandeur, 80 мл — код MS-06">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-06</div>
+            <div class="title">Grandeur, 80 мл</div>
+            <div class="price">75 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+
+          <article
+            class="card"
+            data-code="MS-07"
+            data-title="Barakkat rouge 540, 100 мл"
+            data-price="75 сомони"
+            data-gender="all"
+            data-occasion="all"
+          >
+            <div class="photo-box" data-gallery="images/barakkat_rouge_540.png" data-caption="Barakkat rouge 540, 100 мл — MS-07">
+              <img src="images/barakkat_rouge_540.png" alt="Barakkat rouge 540, 100 мл — код MS-07">
+              <span class="photo-badge">Увеличить</span>
+            </div>
+            <div class="code">Код: MS-07</div>
+            <div class="title">Barakkat rouge 540, 100 мл</div>
+            <div class="price">75 сомони</div>
+            <div class="order-actions">
+              <a class="btn-order btn-whatsapp" href="#" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <a class="btn-order btn-telegram" href="#" target="_blank" rel="noopener noreferrer">Telegram</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" data-category="care">
+        <h2 class="section-title">Дезодоранты и косметика</h2>
+        <div class="grid"></div>
+      </section>
+
+      <section class="section" data-category="combos">
+        <h2 class="section-title">Подарочное комбо</h2>
+        <div class="grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Закрыть">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" type="button" aria-label="Предыдущее фото">&lsaquo;</button>
+    <div class="lightbox-stage" id="lightboxStage">
+      <img class="lightbox-img" id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+      <div class="lightbox-dots" id="lightboxDots"></div>
+    </div>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" type="button" aria-label="Следующее фото">&rsaquo;</button>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
