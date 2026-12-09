@@ -129,6 +129,186 @@ window.MUHSHER_CONFIG = {
       price: 75,
       currency: 'сомони',
       image: 'images/barakkat_rouge_540.png'
+    },
+    {
+      id: 'MS-08',
+      name: 'Saheb',
+      gender: 'male',
+      volume: '100 мл',
+      price: 110,
+      currency: 'сомони',
+      image: 'images/saheb.jpeg'
+    },
+    {
+      id: 'MS-09',
+      name: 'Saheb Intense',
+      gender: 'male',
+      volume: '100 мл',
+      price: 110,
+      currency: 'сомони',
+      image: 'images/saheb_intense.jpeg'
+    },
+    {
+      id: 'MS-10',
+      name: 'Smart Black',
+      gender: 'male',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/smart_black.jpeg'
+    },
+    {
+      id: 'MS-11',
+      name: 'Rave Now',
+      gender: 'male',
+      volume: '100 мл',
+      price: 115,
+      currency: 'сомони',
+      image: 'images/rave_now.jpeg'
+    },
+    {
+      id: 'MS-12',
+      name: 'B Rouge',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/b_rouge.jpeg'
+    },
+    {
+      id: 'MS-13',
+      name: 'Fiero Blue Man',
+      gender: 'male',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/fiero_blue_man.jpeg'
+    },
+    {
+      id: 'MS-14',
+      name: 'Bleu de Chanel',
+      gender: 'male',
+      volume: '100 мл',
+      price: 170,
+      currency: 'сомони',
+      image: 'images/bleu_de_chenel.jpeg'
+    },
+    {
+      id: 'MS-15',
+      name: 'Lee Costa',
+      gender: 'male',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/lee_costa.jpeg'
+    },
+    {
+      id: 'MS-16',
+      name: 'Saif',
+      gender: 'male',
+      volume: '50 мл',
+      price: 100,
+      currency: 'сомони',
+      image: 'images/saif.jpeg'
+    },
+    {
+      id: 'MS-17',
+      name: 'Blooming Flower',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/blooming_flower.jpeg'
+    },
+    {
+      id: 'MS-18',
+      name: 'Pink Dress',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/pink_dress.jpeg'
+    },
+    {
+      id: 'MS-19',
+      name: 'Versus',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/versus.jpeg'
+    },
+    {
+      id: 'MS-20',
+      name: 'Chance',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/chance.jpeg'
+    },
+    {
+      id: 'MS-21',
+      name: 'Change de Canal',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/change_de_canal.jpeg'
+    },
+    {
+      id: 'MS-22',
+      name: 'Mousaf',
+      gender: 'male',
+      volume: '100 мл',
+      price: 90,
+      currency: 'сомони',
+      image: 'images/mousaf.jpeg'
+    },
+    {
+      id: 'MS-23',
+      name: "Eau d'Or",
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/eau_dor.jpeg'
+    },
+    {
+      id: 'MS-24',
+      name: 'Aqua Pura',
+      gender: 'male',
+      volume: '70 мл',
+      price: 100,
+      currency: 'сомони',
+      image: 'images/aqua_pura.jpeg'
+    },
+    {
+      id: 'MS-25',
+      name: 'Eclat Weekend',
+      gender: 'female',
+      volume: '100 мл',
+      price: 85,
+      currency: 'сомони',
+      image: 'images/eclat_weekend.jpeg'
+    },
+    {
+      id: 'MS-26',
+      name: 'Essscentric 05',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/essscentric_05.jpeg'
+    },
+    {
+      id: 'MS-27',
+      name: 'Eclat La Violette',
+      gender: 'female',
+      volume: '100 мл',
+      price: 75,
+      currency: 'сомони',
+      image: 'images/eclat_la_violette.jpeg'
     }
   ]
 };

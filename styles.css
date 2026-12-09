@@ -164,7 +164,7 @@ body {
 }
 
 .section {
-  margin-bottom: 30px;
+  margin-bottom: 24px;
 }
 
 .section.hidden,
@@ -173,14 +173,14 @@ body {
 }
 
 .section-title {
-  margin: 0 0 14px;
-  font-size: 20px;
+  margin: 0 0 12px;
+  font-size: 19px;
 }
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 14px;
   align-items: stretch;
 }
 
@@ -188,19 +188,19 @@ body {
   min-width: 0;
   background-color: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 16px;
-  padding: 12px;
+  border-radius: 14px;
+  padding: 9px;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 6px 18px rgba(36, 25, 24, 0.05);
+  box-shadow: 0 5px 14px rgba(36, 25, 24, 0.05);
 }
 
 .photo-box {
   position: relative;
   width: 100%;
-  aspect-ratio: 1 / 1;
+  aspect-ratio: 4 / 3;
   overflow: hidden;
-  border-radius: 12px;
+  border-radius: 10px;
   background-color: var(--surface-soft);
   cursor: zoom-in;
 }
@@ -214,32 +214,32 @@ body {
 
 .photo-badge {
   position: absolute;
-  right: 8px;
-  bottom: 8px;
+  right: 6px;
+  bottom: 6px;
   background-color: rgba(36, 25, 24, 0.75);
   color: #ffffff;
-  font-size: 12px;
-  padding: 4px 8px;
+  font-size: 11px;
+  padding: 3px 7px;
   border-radius: 999px;
 }
 
 .code {
-  margin-top: 10px;
-  font-size: 12px;
+  margin-top: 7px;
+  font-size: 11px;
   color: var(--muted);
 }
 
 .title {
-  margin: 4px 0 6px;
-  font-size: 16px;
+  margin: 3px 0 5px;
+  font-size: 14px;
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.25;
   word-wrap: break-word;
 }
 
 .price {
-  margin-bottom: 12px;
-  font-size: 17px;
+  margin-bottom: 9px;
+  font-size: 15px;
   font-weight: 700;
   color: var(--accent);
 }
@@ -248,7 +248,7 @@ body {
   margin-top: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
+  gap: 6px;
 }
 
 .btn-order {
@@ -256,10 +256,10 @@ body {
   text-align: center;
   text-decoration: none;
   color: #ffffff;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 700;
-  padding: 9px 8px;
-  border-radius: 10px;
+  padding: 7px 6px;
+  border-radius: 8px;
 }
 
 .btn-whatsapp {
@@ -276,6 +276,66 @@ body {
 
 .btn-telegram:hover {
   background-color: var(--telegram-hover);
+}
+
+@media (max-width: 640px) {
+  body {
+    padding: 12px 10px 36px;
+  }
+
+  .header {
+    padding: 12px 14px;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+
+  .logo {
+    width: 52px;
+    height: 52px;
+  }
+
+  .brand-name {
+    font-size: 21px;
+  }
+
+  .brand-sub {
+    font-size: 12px;
+  }
+
+  .filter-btn,
+  .gender-btn {
+    padding: 7px 11px;
+    font-size: 12px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .card {
+    padding: 6px;
+    border-radius: 12px;
+  }
+
+  .photo-box {
+    aspect-ratio: 4 / 3;
+    border-radius: 8px;
+  }
+
+  .title {
+    font-size: 13px;
+  }
+
+  .price {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .btn-order {
+    font-size: 11px;
+    padding: 6px 4px;
+  }
 }
 
 .lightbox {
